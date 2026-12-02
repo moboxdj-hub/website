@@ -38,6 +38,18 @@
       ]
     }
   ],
+  "rewrites": [
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "empieza.bassroomdjschool.com"
+        }
+      ],
+      "destination": "/empieza.html"
+    }
+  ],
   "redirects": [
     {
       "source": "/",
