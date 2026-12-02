@@ -294,11 +294,8 @@ a:focus-visible{outline:2px solid var(--acid);outline-offset:3px}
         <p class="err" role="alert" hidden></p>
       </div>
       <div class="done" role="status">
-        <p class="kicker">Bassroom DJs School</p>
         <h3>¡Gracias!</h3>
-        <p>Hemos recibido tus datos. Te escribimos con el siguiente paso.</p>
-        <!-- PASARELA DE PAGO: pendiente. Cuando exista, poner su enlace en PAYMENT_URL (script de abajo) y aparecerá aquí un botón. -->
-        <a class="cta-soft" id="pago" href="#" hidden>Continuar</a>
+        <p>Ya tengo tus datos. Te avisaré cuando se abran las plazas.</p>
       </div>
     </form>
   </div>
@@ -327,9 +324,7 @@ a:focus-visible{outline:2px solid var(--acid);outline-offset:3px}
 (function(){
   // Envío al Apps Script de la escuela (correo + hoja). Ver Code.gs actualizado: debe incluir Correo e Inversión.
   var ENDPOINT="https://script.google.com/macros/s/AKfycbxHh7IJkmET-IXHB_6zUwUxeRu9ZlfiJWMcBwbWxu3-ppcnLi06ZwvpHqYpJMkeqHA-/exec";
-  var PAYMENT_URL=""; // pasarela de pago: pendiente (sin enlace inventado)
   var form=document.getElementById("q"),started=false;
-  if(PAYMENT_URL){var pa=document.getElementById("pago");pa.href=PAYMENT_URL;pa.hidden=false;}
   function track(n){try{window.va&&window.va("event",{name:n});}catch(e){}}
   function err(m){var p=form.querySelector(".err");p.textContent=m;p.hidden=!m;}
   form.addEventListener("input",function(){if(!started){started=true;track("landing_cuestionario_iniciado");}});
