@@ -46,9 +46,15 @@ section{padding:2.75rem 0;border-top:1px solid var(--line)}
 .logo small{margin-top:.2rem;font:400 9px/1 var(--mono);letter-spacing:.28em;text-transform:uppercase;color:var(--acid)}
 /* hero */
 .hero{border-top:0;padding:2rem 0 2.5rem;text-align:center;background:radial-gradient(60% 50% at 50% 0,rgba(200,255,0,.07),transparent 70%)}
-.hero h1{font-size:clamp(1.625rem,7.22vw,4.2rem);margin:.65rem 0 .75rem;color:var(--paper);letter-spacing:0}
-.hero h1 em{font-style:normal;color:var(--acid)}
-.lead{font-size:clamp(1.02rem,4.2vw,1.28rem);color:var(--paper);max-width:38rem;margin:0 auto}
+.hero h1{font-size:clamp(1.85rem,8.4vw,3.6rem);margin:.65rem 0 .9rem;color:var(--paper);letter-spacing:0;line-height:.95;white-space:normal}
+.hero-br{display:none}
+@media (max-width:47.99rem){.hero-br{display:block}}
+@media (min-width:48rem){.hero h1{white-space:nowrap}}
+.hero-pain{list-style:none;margin:.15rem auto 0;padding:0;max-width:28rem;text-align:left}
+.hero-pain li{display:flex;gap:.6rem;align-items:flex-start;padding:.32rem 0;font-size:15.5px;line-height:1.4;color:var(--paper)}
+.hero-pain li::before{content:"→";flex:none;color:var(--acid);font:700 13px/1.4 var(--mono)}
+.hero-close{margin:1rem auto 0;max-width:34rem;font-size:clamp(1.02rem,4.2vw,1.2rem);line-height:1.4;color:var(--paper)}
+.hero-close strong{color:var(--acid);font-weight:600}
 .video{position:relative;aspect-ratio:16/9;margin:1.6rem auto 0;max-width:46rem;border:1px solid rgba(200,255,0,.35);background:
  linear-gradient(135deg,rgba(200,255,0,.06),transparent 45%),repeating-linear-gradient(90deg,rgba(255,255,255,.035) 0 1px,transparent 1px 28px),#0d0d0d;display:grid;place-content:center;justify-items:center;gap:.8rem}
 .video svg{width:3.6rem;height:3.6rem}
@@ -164,8 +170,14 @@ a:focus-visible{outline:2px solid var(--acid);outline-offset:3px}
 <section class="hero">
   <div class="wrap">
     <p class="kicker">Bassroom DJs School · Escuela de DJ online</p>
-    <h1>¿Mil tutoriales y <em>sigues sin pinchar</em>?</h1>
-    <p class="lead">Aprende con una guía clara, paso a paso y en directo.</p>
+    <h1>¿Quieres pinchar y no sabes<br class="hero-br"> por dónde empezar?</h1>
+    <ul class="hero-pain">
+      <li>Ves tutoriales sueltos, sin orden ni método</li>
+      <li>No sabes qué equipo comprar</li>
+      <li>Te da vergüenza empezar solo/a</li>
+      <li>Pinchas, pero sientes que no avanzas</li>
+    </ul>
+    <p class="hero-close">No te falta talento. <strong>Te falta un método y alguien que te guíe.</strong></p>
     <div class="video" role="img" aria-label="Vídeo de presentación, próximamente">
       <svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="32" r="30" stroke="#c8ff00" stroke-width="2"/><path d="M26 20l20 12-20 12z" fill="#c8ff00"/></svg>
       <p>Vídeo próximamente</p>
