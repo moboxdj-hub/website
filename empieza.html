@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>¿Tutoriales sin rumbo? Aprende a ser DJ | Bassroom DJs School</title>
-<meta name="description" content="Clases de DJ online en directo, de cero a avanzado. Cuéntame sobre ti y Mónica (Mobox) se pondrá en contacto contigo.">
+<meta name="description" content="Clases de DJ online en directo, de cero a avanzado. Cuéntame sobre ti y Mobox se pondrá en contacto contigo.">
 <meta name="robots" content="noindex, follow">
 <link rel="canonical" href="https://bassroomdjschool.com/empieza">
 <meta property="og:title" content="¿Tutoriales sin rumbo? Aprende a ser DJ">
@@ -181,7 +181,7 @@ a:focus-visible{outline:2px solid var(--acid);outline-offset:3px}
     <div class="video" role="img" aria-label="Vídeo de presentación, próximamente">
       <svg viewBox="0 0 64 64" fill="none" aria-hidden="true"><circle cx="32" cy="32" r="30" stroke="#c8ff00" stroke-width="2"/><path d="M26 20l20 12-20 12z" fill="#c8ff00"/></svg>
       <p>Vídeo próximamente</p>
-      <small>Mónica resuelve aquí tus dudas más habituales.</small>
+      <small>Mobox resuelve aquí tus dudas más habituales.</small>
     </div>
     <a class="cta-soft" href="#inscripcion">Ir a la inscripción <svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6l5 5 5-5"/></svg></a>
   </div>
@@ -229,7 +229,7 @@ a:focus-visible{outline:2px solid var(--acid);outline-offset:3px}
     <div>
       <p class="kicker">Tu mentora</p>
       <h2>Conoce a Mobox</h2>
-      <p style="margin-top:.8rem"><strong>Mónica Solís Ruiz</strong> es DJ profesional, percusionista en vivo y docente, con más de 14 años en salas de referencia.</p>
+      <p style="margin-top:.8rem"><strong>Mobox</strong> es DJ profesional, percusionista en vivo y docente, con más de 14 años en salas de referencia.</p>
       <p>Ocho de ellos como residente en Sala Vogue (Granada). Ha tocado en Mad Cool Festival 2023, Granada Sound 2024 y Cooltural Fest.</p>
       <p>«Te enseñaré lo que funciona en la pista de baile real.»</p>
     </div>
@@ -257,7 +257,7 @@ a:focus-visible{outline:2px solid var(--acid);outline-offset:3px}
       <p style="margin-top:.8rem;color:var(--mix)">Menos de dos minutos. Sin experiencia previa y sin compromiso: la plaza no se paga aquí.</p>
       <ol class="steps">
         <li><span><strong>Respondes</strong> unas preguntas sencillas.</span></li>
-        <li><span><strong>Mónica te escribe</strong> con el siguiente paso.</span></li>
+        <li><span><strong>Mobox te escribe</strong> con el siguiente paso.</span></li>
         <li><span><strong>Eliges tu plan</strong> y reservas tu plaza.</span></li>
       </ol>
     </div>
@@ -289,7 +289,7 @@ a:focus-visible{outline:2px solid var(--acid);outline-offset:3px}
           <label class="chip"><input type="radio" name="inversion" value="Aún no lo sé"><span>Aún no lo sé</span></label>
         </div></fieldset>
         <div class="trap" aria-hidden="true"><label>Web<input type="text" name="web" tabindex="-1" autocomplete="off"></label></div>
-        <label class="consent"><input type="checkbox" name="acepto" required><span>Acepto que Mónica use estos datos solo para contactarme. Más información en la <a href="/privacidad">política de privacidad</a>.</span></label>
+        <label class="consent"><input type="checkbox" name="acepto" required><span>Acepto que Mobox use estos datos solo para contactarme. Más información en la <a href="/privacidad">política de privacidad</a>.</span></label>
         <button class="send" type="submit">Enviar mis datos</button>
         <p class="err" role="alert" hidden></p>
       </div>
@@ -334,7 +334,7 @@ a:focus-visible{outline:2px solid var(--acid);outline-offset:3px}
     if(!nombre){err("Escribe tu nombre.");f.nombre.focus();return;}
     if(tel.replace(/\D/g,"").length<6){err("Escribe un teléfono válido.");f.telefono.focus();return;}
     if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(mail)){err("Escribe un correo válido.");f.email.focus();return;}
-    if(!f.acepto.checked){err("Marca la casilla para que Mónica pueda contactarte.");f.acepto.focus();return;}
+    if(!f.acepto.checked){err("Marca la casilla para que Mobox pueda contactarte.");f.acepto.focus();return;}
     function v(n){var c=form.querySelector('input[name="'+n+'"]:checked');return c?c.value:"";}
     var data={nombre:nombre,telefono:tel,email:mail,contacto:v("contacto"),equipo:v("equipo"),objetivo:v("objetivo"),inversion:v("inversion"),motivo:f.motivo.value.trim(),web:f.web.value,pagina:location.pathname};
     var b=form.querySelector(".send");b.disabled=true;b.textContent="Enviando…";
