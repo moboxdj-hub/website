@@ -75,12 +75,12 @@
     },
     {
       "source": "/reservar",
-      "destination": "https://calendar.app.google/jAWiXbuMA2pQXPar5",
+      "destination": "https://calendar.app.google/V4dFGCMoj4JnyVzs7",
       "permanent": false
     },
     {
       "source": "/reservar/",
-      "destination": "https://calendar.app.google/jAWiXbuMA2pQXPar5",
+      "destination": "https://calendar.app.google/V4dFGCMoj4JnyVzs7",
       "permanent": false
     },
     {
